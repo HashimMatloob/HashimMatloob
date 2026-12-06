@@ -2,8 +2,7 @@
 
 CS student at PIEAS.
 
-Currently learning the MERN stack, solving problems, building projects, and occasionally questioning my life choices after reading yet another article about AI replacing programmers.
-
+fml
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
